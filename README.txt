@@ -2,6 +2,10 @@ This is my personal portfolio website. Hosted on GitHub. Current Domain: uttamde
 
 Release Changelog
 
+v3.3.0 (December 5, 2026)
+1. uttamdeb.com/AT (and /at) now opens the AgentTelemetry landing page at https://agenttelemetry-app.vercel.app/. A query string or #section in the link carries over, and a meta refresh covers browsers without JavaScript.
+2. The redirect page itself loads no analytics; the landing page counts the visit under its own consent banner.
+
 v3.2.0 (August 27, 2026)
 1. Added a new page: /scan-me, a full-screen QR display for sharing a profile at physical events.
 2. Added a new page: /details, a concise profile card the QR points at, sized to one screen with no scrolling.
